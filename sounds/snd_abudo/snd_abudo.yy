@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_abudo",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.0613832,
+  "exportDir":"",
+  "name":"snd_abudo",
+  "parent":{
+    "name":"CLT-RUNNER-NONECLASS",
+    "path":"CLT-RUNNER-NONECLASS.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_abudo.wav",
+  "volume":1.0,
+}
