@@ -1,1 +1,3 @@
-relogio = 120
+randomize()
+
+relogio = choose(240, 340, 450)
